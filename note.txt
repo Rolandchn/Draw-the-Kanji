@@ -1,0 +1,37 @@
+Project Summary: Drawn the Kanji
+Goal: Helps users learn and practice kanji by drawing them.
+
+#Core Features
+##Kanji Drawing + Comparison
+	- Freehand canvas for user to draw kanji
+	- Canvas input is compared (pixel-level) to rendered kanji from a font or KanjiVG
+	- Feedback given based on shape similarity (not stroke order)
+
+##Custom Decks
+	- Search kanji (by character or meaning) using a searchable kanji DB (KANJIDIC2)
+	- Add selected kanji to user-defined decks with personal translations/notes
+	- Practice mode: draw kanji from the deck and get evaluated
+
+##Kanji Metadata
+	- Display of readings, meanings, stroke count, JLPT level
+	- Kanji reference data stored locally in SQL
+
+#Tech Stack
+Frontend : React, TailwindCSS
+
+Backend	: Node.js + Express → now in TypeScript
+
+Drawing	: react-sketch-canvas or react-konva
+
+Comparison : pixelmatch, Canvas API
+
+Database : PostgreSQL (or SQLite for local dev)
+Data Source : KANJIDIC2 (metadata), KanjiVG (optional for stroke info)
+
+
+#FRONT
+React + Vite
+
+##Packages
+	- react-router-dom
+	- react-konva	
